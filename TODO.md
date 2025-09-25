@@ -1,0 +1,4 @@
+- [x] Update requirements.txt to include sentence-transformers and scikit-learn
+- [x] Create data/sentences.csv with sample sentence pairs
+- [x] Modify nsp_predict.py to use Sentence-Transformers and cosine similarity
+- [ ] Test the updated prediction
